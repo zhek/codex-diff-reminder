@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [1.0.0] — 2026-12-23
 
 ### Added
 
@@ -11,3 +11,5 @@
 - File tracking for `apply_patch` patches, file tools exposing `file_path` or
   `path`, simple shell read commands (`cat`, `head`, `tail`, `sed -n`), and
   `@path` mentions in user prompts.
+
+[1.0.0]: https://github.com/zhek/codex-diff-reminder/releases/tag/v1.0.0

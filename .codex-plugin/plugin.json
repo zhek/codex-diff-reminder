@@ -1,6 +1,6 @@
 {
   "name": "codex-diff-reminder",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Claude Code-style file change reminders for OpenAI Codex CLI: detects manual edits (including external paths) and injects line-numbered diffs into context, so you never have to tell the agent to re-read modified files.",
   "author": {
     "name": "zhek",
