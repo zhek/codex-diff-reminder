@@ -54,6 +54,14 @@ codex plugin marketplace add zhek/codex-diff-reminder
 codex plugin add codex-diff-reminder@codex-diff-reminder
 ```
 
+Install from npm:
+
+```bash
+npm install -g codex-diff-reminder
+codex plugin marketplace add "$(npm root -g)/codex-diff-reminder"
+codex plugin add codex-diff-reminder@codex-diff-reminder
+```
+
 Install from a local checkout:
 
 ```bash
@@ -72,13 +80,7 @@ Changing hook files invalidates hook approval: re-approve them in `/hooks`, or p
 
 ## Requirements
 
-- OpenAI Codex CLI with hooks enabled. In `~/.codex/config.toml`:
-
-  ```toml
-  [features]
-  codex_hooks = true
-  ```
-
+- OpenAI Codex CLI; lifecycle hooks are enabled by default, and no `codex_hooks` feature flag is needed.
 - Plugin hooks approved through `/hooks` in Codex.
 - `node` (Node.js `>=22`) available on `PATH` for running the hook script. The script uses only Node.js built-in modules and has no runtime dependencies.
 
