@@ -1,0 +1,40 @@
+{
+  "name": "codex-diff-reminder",
+  "version": "0.0.0",
+  "description": "Claude Code-style file change reminders for OpenAI Codex CLI: detects manual edits (including external paths) and injects line-numbered diffs into context, so you never have to tell the agent to re-read modified files.",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "codex-plugin",
+    "codex-cli",
+    "claude-code",
+    "system-reminder",
+    "file-watcher",
+    "diff",
+    "ai-agent"
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhek/codex-diff-reminder.git"
+  },
+  "homepage": "https://github.com/zhek/codex-diff-reminder#readme",
+  "bugs": {
+    "url": "https://github.com/zhek/codex-diff-reminder/issues"
+  },
+  "files": [
+    ".codex-plugin/",
+    ".agents/",
+    "hooks/",
+    "scripts/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
