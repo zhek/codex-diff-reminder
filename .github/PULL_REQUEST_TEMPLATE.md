@@ -28,8 +28,7 @@ Then delete this comment.
 
 - [ ] The PR title is a Conventional Commit (`feat: …`, `fix: …`, `docs: …`, `chore: …`) and has no scope.
 - [ ] The branch is named as shown above, one branch per unit of work.
-- [ ] `bun test` passes.
-- [ ] `bunx tsc --noEmit` passes.
+- [ ] `node --test` passes.
 - [ ] New behaviour and bug fixes come with automated tests in the same PR.
 - [ ] `README.md` is updated in English; the project has no `README.ru.md` and no `docs/` tree.
 - [ ] If entrypoints or the published package changed, the packed tarball is verified.
