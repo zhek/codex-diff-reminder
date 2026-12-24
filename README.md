@@ -5,6 +5,8 @@ Claude Code-style file change reminders for OpenAI Codex CLI: detects manual edi
 [![npm version](https://img.shields.io/npm/v/codex-diff-reminder)](https://www.npmjs.com/package/codex-diff-reminder)
 [![License: MIT](https://img.shields.io/npm/l/codex-diff-reminder)](https://github.com/zhek/codex-diff-reminder/blob/main/LICENSE)
 
+**Related diff-reminder plugins:** [OpenCode](https://github.com/zhek/opencode-diff-reminder) · [Antigravity](https://github.com/zhek/antigravity-diff-reminder) · [Qwen](https://github.com/zhek/qwen-diff-reminder)
+
 ## Why use it
 
 - **No manual re-read prompts:** Edit files in your editor between prompts—the agent automatically receives the updated lines on your next message.
