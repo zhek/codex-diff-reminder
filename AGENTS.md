@@ -74,5 +74,5 @@ Rules:
 
 - Official Codex documentation: `https://developers.openai.com/codex/`. The source repository is `https://github.com/openai/codex`, and the curated plugin examples are in `https://github.com/openai/plugins`.
 - Relevant pages: `plugins/build#plugin-structure`, `config-advanced#hooks`, `skills`, and `cli/slash-commands` under `https://developers.openai.com/codex/`.
-- When filling out `README.md`, start with `# Codex Diff reminder` exactly — the original heading, no brand and no emoji — followed by one sentence: what the plugin adds and where. It is the only user-facing document.
+- When filling out `README.md`, start with `# Codex Diff Reminder` exactly — the original heading, no brand and no emoji — followed by one sentence: what the plugin adds and where. It is the only user-facing document.
 - `README.md` is published on npm, so every link and image is a full `https://…` URL, including the license.
